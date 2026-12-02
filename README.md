@@ -77,6 +77,7 @@ Alternatives to Illustrator, XD and Canva.
 - [Boxy SVG](https://boxy-svg.com) - SVG editor for the browser and desktop.
 - [Linearity Curve](https://www.linearity.io/curve) - Free vector editor, formerly Vectornator.
 - [Penpot](https://penpot.app) - Open source design and prototyping tool, an alternative to Figma and XD.
+- [Kite](https://kite.new) - Browser and desktop UI design tool with a free plan, an alternative to XD where AI agents can edit the same file.
 - [SVGcode](https://svgco.de) - Browser tool that converts bitmap images to SVG.
 - [VTracer](https://www.visioncortex.org/vtracer) - Open source image to vector converter that handles colour images.
 

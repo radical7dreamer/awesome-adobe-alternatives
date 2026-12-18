@@ -66,6 +66,7 @@ Alternatives to Procreate and Photoshop's brush tools.
 - [LibreSprite](https://libresprite.github.io) - Open source fork of an older Aseprite release.
 - [Lospec Pixel Editor](https://apps.lospec.com/pixel-editor) - Browser pixel editor with a large palette library.
 - [Aseprite](https://www.aseprite.org) - The standard desktop sprite editor. Paid, with source available to build yourself.
+- [PixelArtHive](https://pixelarthive.com/) - Free browser tools for converting images to pixel art and enlarging sprites at integer scales.
 
 ## Vector and Design
 

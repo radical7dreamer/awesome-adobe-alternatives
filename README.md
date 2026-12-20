@@ -56,6 +56,7 @@ Alternatives to Procreate and Photoshop's brush tools.
 - [FireAlpaca](https://firealpaca.com) - Free desktop painting app with layers and comic tools.
 - [MediBang Paint](https://medibangpaint.com) - Free painting and manga app for desktop and mobile.
 - [Excalidraw](https://excalidraw.com) - Browser whiteboard for hand drawn diagrams.
+- [DrawMini](https://drawmini.com) - Free browser painting app with a Windows 11 Paint style layout for Mac, Linux and Chromebook. No account, no AI, work saved locally.
 
 ## Pixel Art
 
